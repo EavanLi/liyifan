@@ -92,7 +92,7 @@ R. Liu, J. Liu, Y. Li, J. Liu, A random dynamic grouping based weight optimizati
 
 ## 加入我们
 
-<font color="#FF0000">**欢迎有意愿参与科研项目的同学与我联系！
+<font color="#FF0000">**欢迎有意愿参与科研项目的同学与我联系！也欢迎保研、考研的同学提前与我联系！
 无论你是本科生还是研究生，只要对人工智能、低空经济或计算机视觉方向有浓厚兴趣，都欢迎加入我的研究小组。
 我将提供全程、细致的学术指导，注重每一位学生的成长与发展，力求营造一个友好、互助、高产出的科研环境。
 联系方式：liyifan@cueb.edu.cn**</font>
